@@ -50,30 +50,6 @@ app/src/main/res/xml/device_admin.xml
 
 ## 1. `.github/workflows/build.yml`
 
-```yaml
-name: Build XENO APK
-on:
-  push:
-    branches: [main, master]
-  workflow_dispatch:
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: 17
-      - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: 8.9
-      - name: Build release APK
-        run: gradle assembleRelease --no-daemon --stacktrace
-      - uses: actions/upload-artifact@v4
-        with:
-          name: XENO-Media-Player-APK
-          path: app/build/outputs/apk/release/*.apk
 ```
 
 ---
