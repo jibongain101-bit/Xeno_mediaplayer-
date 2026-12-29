@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Create project files from XENO-ALL-FILES.txt
+      - name: Create project files from XENO-ALL-FILES(1).txt
         run: |
           python3 - <<'PY'
           import re, os
